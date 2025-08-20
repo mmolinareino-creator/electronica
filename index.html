@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Historia de la Electricidad - Electrónica General</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #003366;
+      color: white;
+    }
+    header {
+      background-color: #002244;
+      padding: 20px;
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+    }
+    nav {
+      background-color: #004080;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 10px;
+      transition: background-color 0.3s ease;
+    }
+    nav a:hover {
+      background-color: #0073e6;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px 40px;
+      background-color: #00509e;
+      border-radius: 18px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.7);
+    }
+    section {
+      padding: 25px 0;
+      border-bottom: 2px solid #66b3ff;
+    }
+    section:last-child {
+      border-bottom: none;
+    }
+    h2 {
+      border-bottom: 3px solid #99ccff;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      color: #cce6ff;
+      font-size: 1.8rem;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    img.topic-image {
+      max-width: 100%;
+      max-height: 260px;
+      border-radius: 12px;
+      margin: 18px 0;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+      display: block;
+      object-fit: contain;
+    }
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  Electrónica General: Historia de la Electricidad
+</header>
+
+<nav>
+  <a href="#historia-cientificos">Historia y científicos colaboradores</a>
+  <a href="#magnitudes">Magnitudes eléctricas</a>
+  <a href="#instrumentos">Instrumentos de medición</a>
+  <a href="#practicas-multimetro">Prácticas de uso del multímetro</a>
+</nav>
+
+<main>
+
+  <section id="historia-cientificos">
+    <h2>Historia y científicos colaboradores</h2>
+    <p>
+      La historia de la electricidad involucra a numerosos científicos que realizaron aportes fundamentales:
+    </p>
+    <ul>
+      <li><strong>William Gilbert:</strong> formalizó el término electricidad y estudió magnetismo.</li>
+      <li><strong>Benjamin Franklin:</strong> experimento con la cometa y teoría de cargas.</li>
+      <li><strong>Alessandro Volta:</strong> inventor de la pila eléctrica, unidad "voltio".</li>
+      <li><strong>Hans Christian Ørsted:</strong> descubrió que la corriente genera campo magnético.</li>
+      <li><strong>André-Marie Ampère:</strong> fundador del electromagnetismo.</li>
+      <li><strong>Michael Faraday:</strong> descubrió la inducción electromagnética.</li>
+      <li><strong>Nikola Tesla y Thomas Edison:</strong> pioneros en la aplicación práctica de la electricidad.</li>
+    </ul>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Benjamin_Franklin_by_Joseph_Duplessis_1777.jpg/440px-Benjamin_Franklin_by_Joseph_Duplessis_1777.jpg" alt="Benjamin Franklin" class="topic-image" />
+  </section>
+
+  <section id="magnitudes">
+    <h2>Magnitudes eléctricas</h2>
+    <p>
+      Las magnitudes básicas son:
+    </p>
+    <ul>
+      <li><strong>Voltaje (V):</strong> diferencia de potencial eléctrico.</li>
+      <li><strong>Intensidad (I):</strong> corriente eléctrica en amperios.</li>
+      <li><strong>Resistencia (Ω):</strong> oposición al paso de corriente.</li>
+      <li><strong>Potencia (W):</strong> energía consumida o generada por unidad de tiempo.</li>
+    </ul>
+    <p>Estas magnitudes se relacionan por la Ley de Ohm: <code>V = I × R</code>.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Ohms_law_simple_circuit_diagram.svg" alt="Diagrama ley de Ohm" class="topic-image" />
+  </section>
+
+  <section id="instrumentos">
+    <h2>Instrumentos de medición</h2>
+    <p>En electrónica se usan:</p>
+    <ul>
+      <li><strong>Multímetro:</strong> mide voltaje, corriente y resistencia.</li>
+      <li><strong>Galvanómetro:</strong> detecta corriente eléctrica muy pequeña.</li>
+      <li><strong>Electroscopio:</strong> detecta cargas eléctricas estáticas.</li>
+    </ul>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Multimeter_with_Accessories.jpg/440px-Multimeter_with_Accessories.jpg" alt="Imagen de multímetro" class="topic-image" />
+  </section>
+
+  <section id="practicas-multimetro">
+    <h2>Prácticas de uso del multímetro</h2>
+    <p>Usos comunes:</p>
+    <ul>
+      <li>Medir voltaje en corriente continua (DC) y alterna (AC).</li>
+      <li>Medir resistencia y comprobar continuidad.</li>
+      <li>Medir corriente eléctrica en circuitos.</li>
+    </ul>
+    <p>Es fundamental seleccionar el modo correcto en el multímetro y conectar las puntas adecuadamente.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Multimeter_Wiring_Diagram.jpg" alt="Conexión multímetro" class="topic-image" />
+  </section>
+
+</main>
+
+</body>
+</html>
